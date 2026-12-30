@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Saurav Adhikari, Senior Data Engineer</title>
+<style>
+@page{size:Letter;margin:0.42in 0.55in}
+*{box-sizing:border-box}
+body{margin:0;font:9.4pt/1.33 Helvetica,Arial,sans-serif;color:#1a1a1a}
+h1{font-size:20pt;margin:0;letter-spacing:-.2px;line-height:1.1}
+.role{font-size:11pt;color:#408CFF;font-weight:600;margin:2px 0 4px}
+.ct{color:#444;font-size:9pt}
+.ct span+span::before{content:"  |  ";color:#aaa;white-space:pre}
+h2{font-size:10pt;text-transform:uppercase;letter-spacing:.6px;color:#408CFF;border-bottom:1px solid #cdd6e2;padding-bottom:2px;margin:9px 0 4px}
+p{margin:0}
+p,li{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.job{margin-top:4px}
+.jh{display:flex;justify-content:space-between;gap:12px;font-weight:700}
+.jh em{font-style:normal;font-weight:400;color:#555;white-space:nowrap}
+.co{display:flex;justify-content:space-between;font-weight:700;font-size:10pt;margin-top:2px}
+.co em{font-style:normal;font-weight:400;color:#555}
+ul{margin:2px 0 0;padding-left:15px}
+li{margin:1px 0}
+.sk{display:grid;grid-template-columns:118px 1fr;gap:2px 10px}
+.sk b{font-weight:700}
+.ed{display:flex;justify-content:space-between;gap:12px}
+.ed em{font-style:normal;color:#555;white-space:nowrap}
+</style></head><body>
+<h1>Saurav Adhikari</h1>
+<div class="role">Senior Data Engineer, US healthcare data</div>
+<div class="ct"><span>Kathmandu, Nepal</span><span>Open to remote work on US hours</span><span>sauravu12@gmail.com</span><span>+977-9860450258</span><span>linkedin.com/in/sauravad</span></div>
+
+<h2>Summary</h2>
+<p>Data engineer with 4+ years of experience building pipelines for US healthcare data, mainly the machine-readable price files that health plans and hospitals publish, as well as PHI. I lead a team of 8 engineers and analysts, own our quarterly data refresh from pipeline run to production, and use AI coding agents every day for SQL analysis, data QA and reporting.</p>
+
+<h2>Experience</h2>
+<div class="co">Deerhold Ltd., Kathmandu <em>Mar 2022 – present</em></div>
+
+<div class="job"><div class="jh">Senior Data Engineer <em>Jan 2026 – present</em></div>
+<ul>
+<li>Lead a team of 8 engineers and analysts across two healthcare data products built on payer price files.</li>
+<li>Own the quarterly data refresh end to end: pipeline runs, QA sign-off and production deployment.</li>
+<li>Serve as the subject matter expert for internal teams and turn their business needs into technical requirements.</li>
+<li>Use AI coding agents to speed up SQL analysis, data QA and client reports.</li>
+</ul></div>
+
+<div class="job"><div class="jh">Data Engineer, Team Lead <em>Feb 2024 – Jan 2026</em></div>
+<ul>
+<li>Led a cross-functional team of 8 across two healthcare data projects and took both from planning through release.</li>
+<li>Shipped every quarterly data refresh on time.</li>
+<li>Automated QA/QC workflows, cutting manual testing hours by 50% and improving data accuracy.</li>
+<li>Worked with designers to rework the UI/UX flows of our data products.</li>
+</ul></div>
+
+<div class="job"><div class="jh">Associate Data Engineer <em>Oct 2022 – Jan 2024</em></div>
+<ul>
+<li>Built secure ETL pipelines that process PHI for in-house healthcare products.</li>
+<li>Led the technical rollout of a price-transparency analytics product to its first 6+ major clients, including data validation and client-side QA.</li>
+</ul></div>
+
+<div class="job"><div class="jh">Data Analyst Intern <em>Mar 2022 – Sep 2022</em></div>
+<ul>
+<li>Migrated legacy survey data to a new architecture using SQL mappings.</li>
+<li>Researched the payer price files that became mandatory in July 2022; my findings shaped the brief for the company's first analytics product built on that data.</li>
+</ul></div>
+
+<h2>Selected pipelines</h2>
+<ul>
+<li><b>Payer price-file ingestion</b> (Python, streaming parsers, cloud storage): a two-stage pipeline that finds each payer's index files, streams very large rate files without loading them whole, standardizes rates, billing codes and provider identifiers, and writes analysis-ready files with run reports.</li>
+<li><b>Hospital-to-payer transformation</b> (PySpark): maps hospital price files (CSV and JSON) into the payer in-network layout so the two can be compared; a second, optimized version handles larger files.</li>
+<li><b>QA pipeline</b> (SQL, Python): checks every stage from file discovery to load, including plan coverage, network completeness and exclusions, produces per-payer reports and tracks each issue until it&rsquo;s fixed.</li>
+</ul>
+
+<h2>Skills</h2>
+<div class="sk">
+<b>Languages</b><span>Python, SQL, Bash</span>
+<b>AWS</b><span>S3, Glue, Athena, Lambda</span>
+<b>Data processing</b><span>PySpark, pandas, Trino, Apache Iceberg, Airflow</span>
+<b>Databases</b><span>PostgreSQL, MySQL, SQLite</span>
+<b>Tools</b><span>Git, pytest, Streamlit, Flask, Claude Code</span>
+<b>Healthcare data</b><span>Transparency in Coverage, hospital price transparency, PHI and HIPAA, provider data (NPI, TIN), CPT, HCPCS and DRG codes, Medicare fee schedules</span>
+<b>Leadership</b><span>Team leadership, stakeholder communication, requirements gathering</span>
+</div>
+
+<h2>Education</h2>
+<div class="ed"><span><b>BSc Computer Science and Information Technology</b>, Deerwalk Institute of Technology, Kathmandu</span><em>2018 – 2022</em></div>
+<div class="ed"><span><b>+2 Science</b>, Trinity International College, Kathmandu</span><em>2016 – 2018</em></div>
+</body></html>
