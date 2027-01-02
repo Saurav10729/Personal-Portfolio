@@ -24,7 +24,7 @@ def main():
     DIST.mkdir()
     html = (SRC / "index.html").read_text()
     html = html.replace("<title>Saurav Adhikari resume</title>",
-                        "<title>Saurav Adhikari · Senior Data Engineer</title>")
+                        "<title>Saurav Adhikari · Portfolio</title>")
     (DIST / "index.html").write_text(html)
     for f in sorted((SRC / "assets").iterdir()):
         if f.is_file() and not f.name.startswith("."):
