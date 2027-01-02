@@ -11,6 +11,14 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Saurav Adhikari · Senior Data Engineer">
 <meta property="og:description" content="Saurav Adhikari, Senior Data Engineer working with US healthcare price data. Career, skills, pipelines and a downloadable resume.">
+<meta property="og:url" content="https://sauravad.pages.dev/">
+<meta property="og:site_name" content="Saurav Adhikari">
+<meta property="og:image" content="https://sauravad.pages.dev/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A README window with Saurav Adhikari, Senior Data Engineer, over a sunrise view of Kathmandu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://sauravad.pages.dev/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -1139,10 +1147,13 @@ function mailForm(f,w){
   if(bad.length){bad.forEach(([n])=>F(n).setAttribute('aria-invalid','true'));st.classList.add('err');st.textContent='Add '+bad.map(b=>b[1]).join(', ').replace(/, ([^,]*)$/,' and $1')+'.';F(bad[0][0]).focus();return}
   if(F('botcheck').checked)return;
   btn.disabled=true;st.classList.remove('err');st.textContent='Sending…';
-  try{const ctl=new AbortController(),tm=setTimeout(()=>ctl.abort(),15000);
-   const res=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},signal:ctl.signal,
-    body:JSON.stringify({access_key:W3F,subject:'Portfolio: '+(F('subject').value.trim()||'New message from '+name),from_name:'Portfolio contact form',name,email:em,replyto:em,message:msg,botcheck:false})});
-   clearTimeout(tm);const j=await res.json().catch(()=>({}));if(!res.ok||!j.success)throw new Error(j.message||'failed');
+  const post=async(url,data)=>{const ctl=new AbortController(),tm=setTimeout(()=>ctl.abort(),15000);
+   try{const res=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},signal:ctl.signal,body:JSON.stringify(data)});
+    const j=await res.json().catch(()=>({}));if(!res.ok||!j.success)throw new Error(j.message||'failed')}finally{clearTimeout(tm)}};
+  const sub=F('subject').value.trim();
+  try{/* the site's own mail function (designed email), then Web3Forms */
+   try{await post('/api/contact',{name,email:em,subject:sub,message:msg,botcheck:false})}
+   catch(e1){await post('https://api.web3forms.com/submit',{access_key:W3F,subject:'Portfolio: '+(sub||'New message from '+name),from_name:'Portfolio contact form',name,email:em,replyto:em,message:msg,botcheck:false})}
    const box=f.parentNode;box.innerHTML=`<div class="msent" role="status"><span class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h2>Message sent</h2><p>Thanks, ${esc(name.split(' ')[0])}. I&rsquo;ll reply to ${esc(em)}.</p><button class="btn" type="button">Close</button></div>`;
    box.querySelector('.btn').addEventListener('click',()=>closeWin(w));box.querySelector('.btn').focus({preventScroll:true});
   }catch(err){btn.disabled=false;st.classList.add('err');st.innerHTML=`Couldn&rsquo;t send from here. <a href="${mailto()}">Email me instead</a>.`}

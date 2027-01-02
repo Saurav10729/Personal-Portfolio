@@ -1,6 +1,6 @@
 """Build the deployable site: src/ -> dist/.
 
-dist/ is exactly what gets uploaded to Cloudflare (Workers static assets):
+dist/ is exactly what gets deployed to Cloudflare Pages (functions/ deploys alongside it):
 index.html, every file in src/assets/ (served from the root) and _headers.
 """
 from pathlib import Path

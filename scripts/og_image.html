@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<!-- Link preview image (og.jpg, 1200x630). Rendered by scripts/make_og.sh. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+:root{--ui:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--ink:#151618;--ink-2:#54575A;--ink-3:#7E8184;--rule:rgba(0,0,0,.08)}
+*{box-sizing:border-box}
+html,body{margin:0;width:1200px;height:630px;overflow:hidden;font-family:var(--ui);color:var(--ink);-webkit-font-smoothing:antialiased}
+.wall{position:absolute;inset:0;background:url(../src/assets/wall-day.jpg) 50% 62%/cover}
+.wall::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 40%,rgba(0,0,0,.18))}
+.win{position:absolute;left:598px;top:104px;width:548px;border-radius:16px;overflow:hidden;
+  background:rgba(255,255,255,.74);-webkit-backdrop-filter:blur(30px) saturate(1.5);backdrop-filter:blur(30px) saturate(1.5);
+  box-shadow:0 34px 80px rgba(0,0,0,.34),0 4px 14px rgba(0,0,0,.16),inset 0 0 0 1px rgba(255,255,255,.55)}
+.tb{height:52px;display:flex;align-items:center;padding:0 18px;background:rgba(245,245,242,.55);border-bottom:1px solid var(--rule);position:relative}
+.lights{display:flex;gap:10px}
+.lights i{width:15px;height:15px;border-radius:50%;display:block}
+.c{background:#FF5F57}.m{background:#FEBC2E}.z{background:#28C840}
+.tt{position:absolute;left:0;right:0;text-align:center;font-size:17px;font-weight:600;color:var(--ink-2);display:flex;justify-content:center;align-items:center;gap:8px}
+.tt svg{width:17px;height:19px}
+.body{padding:34px 38px 36px}
+.who{display:flex;align-items:center;gap:22px}
+.who img{width:96px;height:96px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 3px #fff,0 4px 14px rgba(0,0,0,.18)}
+h1{margin:0;font-size:42px;line-height:1.05;font-weight:650;letter-spacing:-.02em}
+.role{margin-top:8px;font-size:23px;color:var(--ink-2)}
+.line{margin:28px 0 24px;height:1px;background:var(--rule)}
+.tags{display:flex;gap:10px;flex-wrap:wrap}
+.tags span{font-size:17px;padding:7px 14px;border-radius:999px;background:rgba(0,0,0,.055);color:var(--ink)}
+.url{margin-top:26px;display:inline-flex;align-items:center;gap:9px;height:40px;padding:0 16px 0 12px;border-radius:20px;background:rgba(64,140,255,.16);font-size:18px;font-weight:600;color:#1F5FCC}
+.url svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+</style>
+</head>
+<body>
+<div class="wall"></div>
+<div class="win">
+  <div class="tb">
+    <div class="lights"><i class="c"></i><i class="m"></i><i class="z"></i></div>
+    <div class="tt"><svg viewBox="0 0 16 18"><path d="M2 1.5h8l4 4v11H2z" fill="#fff" stroke="#9AA0A6"/><path d="M10 1.5v4h4" fill="#E6E8EB" stroke="#9AA0A6"/><path d="M4.5 9h7M4.5 11.5h7M4.5 14h4.5" stroke="#9AA0A6"/></svg>README</div>
+  </div>
+  <div class="body">
+    <div class="who">
+      <img src="../src/assets/avatar-lg.jpg" alt="">
+      <div><h1>Saurav Adhikari</h1><div class="role">Senior Data Engineer</div></div>
+    </div>
+    <div class="line"></div>
+    <div class="tags"><span>Healthcare price data</span><span>Data pipelines</span><span>Kathmandu</span></div>
+    <div class="url"><svg viewBox="0 0 24 24"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>sauravad.pages.dev</div>
+  </div>
+</div>
+</body>
+</html>
