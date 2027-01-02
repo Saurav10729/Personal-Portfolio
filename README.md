@@ -16,7 +16,7 @@ scripts/
   sync_resume.py        copies the one-page resume into the in-site PDF viewer
   make_pdf.sh           prints resume_onepage.html to assets/resume.pdf (headless Chrome)
   og_image.html         the link preview design
-  make_og.sh            renders og_image.html to assets/og.jpg (headless Chrome)
+  make_og.sh            renders og_image.html to assets/og-window.jpg (headless Chrome)
 functions/api/contact.js  Cloudflare Pages function that sends Contact Me messages
 email/template.js       the HTML email that function sends
 dist/                   the built site, ready to deploy
